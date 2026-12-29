@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:53:08.062Z",
+  "updatedAt": "2026-12-29T07:59:23.902Z",
   "sourceUrl": "https://imenu.com.tw/PokeHouse/PH_SanSia/menu",
   "apiBase": "https://api.idelivery.com.tw",
   "companyId": 4030,
@@ -279,8 +279,8 @@
       "id": 1887596,
       "name": "日式紅豆湯",
       "price": 45,
-      "soldOut": true,
-      "soldStatus": 2,
+      "soldOut": false,
+      "soldStatus": 1,
       "stock": null,
       "hidden": false
     },
